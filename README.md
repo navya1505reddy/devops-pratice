@@ -1,0 +1,2 @@
+# devops-pratice
+pratice devops
